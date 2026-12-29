@@ -57,5 +57,5 @@ The [Claude Certified Architect – Foundations exam guide](https://cc.sj-cdn.ne
 
 ## Useful resources 
 
-The Nextworks *Ultimate Anthropic CCA Exam Guide* and the supplied Claude Architect cheat sheet informed the study priorities. The certificate supplied the credential name. 
+The Nextworks *Ultimate Anthropic CCA Exam Guide* and the supplied Claude Architect cheat sheet informed the study priorities. 
 https://aicertguides.com/learn
