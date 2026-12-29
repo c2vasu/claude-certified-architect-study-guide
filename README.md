@@ -1,6 +1,6 @@
 # Claude Certified Architect – Foundations Study Guide
 
-Use this guide to practice designing applications with Claude. Each section pairs an architectural decision with a concrete failure case, a short exercise and a Quick Check with expandable answers.
+Each lesson pairs a concept with an exam trap, a production incident, a decision and a hands-on exercise. Choose your answer before expanding the explanation for each option.
 
 Use the [cheat sheet](cheat-sheet.md) to diagnose a failure quickly. The [exam outline](sources/official-guide.md) links to all 30 objectives.
 
@@ -26,9 +26,9 @@ The [official exam guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmma
 | 5 | [Context management and reliability](sections/section5_context.md) | 15% | 6 |
 | | **Total** | **100%** | **30** |
 
-The Quick Checks cover each objective once. Their distribution reflects the number of objectives. Use the exam weights to plan revision time, and keep your practice score separate from the official scaled score.
+[Practice by scenario](practice/README.md) groups the 30 questions into six case files. Use `python3 practice/practice.py` for an offline session with answers hidden until the end. The set includes 21 single-answer and nine two-answer questions. Each objective appears once, so the practice distribution differs from the exam weights.
 
-## Six scenario drills
+## Six open-ended design drills
 
 For each situation, write two actions before opening the worked answer. Identify the evidence that would change your decision.
 

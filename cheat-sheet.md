@@ -1,6 +1,6 @@
 # Claude Certified Architect – Foundations Cheat Sheet
 
-[Study guide](README.md) · [Exam outline](sources/official-guide.md) · [Scenario drills](README.md#six-scenario-drills)
+[Study guide](README.md) · [Exam outline](sources/official-guide.md) · [Scenario drills](README.md#six-open-ended-design-drills)
 
 Start with the first place where the evidence goes wrong. If a worker found a fact, check the handoff before changing its search. If the fact never reached the worker, inspect the assignment. Each row links to the lesson that explains the underlying mechanism.
 
