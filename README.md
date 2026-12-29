@@ -4,7 +4,9 @@
 
 ## 🏅 My Certification
 
-[![Claude Certified Architect – Foundations badge issued by Anthropic](https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob)](https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url)
+<a href="https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url">
+  <img src="sources/sources/Claude-Certified-Architect-Foundations-Certificate.png" alt="Claude Certified Architect – Foundations badge" width="850">
+</a>
 
 I passed the **Claude Certified Architect – Foundations** exam. [Verify on Credly](https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url)
 
