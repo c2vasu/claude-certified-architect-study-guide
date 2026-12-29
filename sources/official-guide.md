@@ -55,6 +55,7 @@ The [Claude Certified Architect – Foundations exam guide](https://cc.sj-cdn.ne
 - Claude Code — [Memory and rules](https://code.claude.com/docs/en/memory), [skills](https://code.claude.com/docs/en/skills), [MCP configuration](https://code.claude.com/docs/en/mcp) and [CLI reference](https://code.claude.com/docs/en/cli-reference).
 - Claude API — [Conversation history](https://platform.claude.com/docs/en/build-with-claude/working-with-messages), [prompting practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) and [batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing).
 
-## Source notes
+## Useful resources 
 
-The Nextworks *Ultimate Anthropic CCA Exam Guide* and the supplied Claude Architect cheat sheet informed the study priorities. The certificate supplied the credential name. The Gen AI Leader repository supplied the folder layout. [AI Cert Guides](https://aicertguides.com/learn) informed the lesson sequence. The [practice cases](../practice/README.md) use original incidents, choices, explanations and exercises. The [cheat sheet](../cheat-sheet.md) groups additional diagnostic examples by domain. The lessons, scenarios and questions here were written for this guide. The source files and personal credential information remain outside the repository.
+The Nextworks *Ultimate Anthropic CCA Exam Guide* and the supplied Claude Architect cheat sheet informed the study priorities. The certificate supplied the credential name. 
+https://aicertguides.com/learn
