@@ -5,7 +5,7 @@
 ## 🏅 My Certification
 
 <a href="https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url">
-  <img src="sources/sources/Claude-Certified-Architect-Foundations-Certificate.png" alt="Claude Certified Architect – Foundations badge" width="850">
+  <img src="sources/Claude-Certified-Architect-Foundations-Certificate.png" alt="Claude Certified Architect – Foundations badge" width="850">
 </a>
 
 I passed the **Claude Certified Architect – Foundations** exam. [Verify on Credly](https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url)
