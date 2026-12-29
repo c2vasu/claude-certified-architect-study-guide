@@ -1,5 +1,15 @@
 # Claude Certified Architect – Foundations Study Guide
 
+> The **Claude Certified Architect – Foundations** exam is designed for solution architects who build production applications with Claude. It draws on **hands-on experience** with Claude Code, the Claude Agent SDK, the Claude API and the Model Context Protocol (MCP). You’ll decide when to let an agent act, when to enforce a rule in code and when to involve a human.
+
+## 🏅 My Certification
+
+[![Claude Certified Architect – Foundations badge issued by Anthropic](https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob)](https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url)
+
+I passed the **Claude Certified Architect – Foundations** exam. [Verify on Credly](https://www.credly.com/badges/99704ebf-be3b-499a-b683-975c2b6e31dd/public_url)
+
+## How to use this guide
+
 Each lesson pairs a concept with an exam trap, a production incident, a decision and a hands-on exercise. Choose your answer before expanding the explanation for each option.
 
 Use the [cheat sheet](cheat-sheet.md) to diagnose a failure quickly. The [exam outline](sources/official-guide.md) links to all 30 objectives.
