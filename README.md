@@ -38,8 +38,6 @@ The [official exam guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmma
 | 5 | [Context management and reliability](sections/section5_context.md) | 15% | 6 |
 | | **Total** | **100%** | **30** |
 
-[Practice by scenario](practice/README.md) groups the 30 questions into six case files. Use `python3 practice/practice.py` for an offline session with answers hidden until the end. The set includes 21 single-answer and nine two-answer questions. Each objective appears once, so the practice distribution differs from the exam weights.
-
 ## Six open-ended design drills
 
 For each situation, write two actions before opening the worked answer. Identify the evidence that would change your decision.
